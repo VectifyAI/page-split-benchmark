@@ -1,0 +1,26 @@
+{
+ "file_name": "trump_individual_2016_Form 1040 2016-2.pdf",
+ "pages": 139,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 1,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 2,
+   "end_page": 10,
+   "type": "supplement"
+  },
+  {
+   "start_page": 11,
+   "end_page": 11,
+   "type": "supplement"
+  },
+  {
+   "start_page": 12,
+   "end_page": 139,
+   "type": "supplement"
+  }
+ ]
+}

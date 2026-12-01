@@ -1,0 +1,81 @@
+{
+ "file_name": "trump_business_2018_DTTM Operations 2018.pdf",
+ "pages": 130,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 6,
+   "type": "Form 1065"
+  },
+  {
+   "start_page": 7,
+   "end_page": 7,
+   "type": "supplement"
+  },
+  {
+   "start_page": 8,
+   "end_page": 9,
+   "type": "Form 4562"
+  },
+  {
+   "start_page": 10,
+   "end_page": 10,
+   "type": "supplement"
+  },
+  {
+   "start_page": 11,
+   "end_page": 40,
+   "type": "supplement"
+  },
+  {
+   "start_page": 41,
+   "end_page": 44,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 45,
+   "end_page": 102,
+   "type": "supplement"
+  },
+  {
+   "start_page": 103,
+   "end_page": 105,
+   "type": "Schedule M-3 (Form 1120/1065)"
+  },
+  {
+   "start_page": 106,
+   "end_page": 117,
+   "type": "supplement"
+  },
+  {
+   "start_page": 118,
+   "end_page": 118,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 119,
+   "end_page": 119,
+   "type": "supplement"
+  },
+  {
+   "start_page": 120,
+   "end_page": 121,
+   "type": "Schedule K-1 (Form 1065)"
+  },
+  {
+   "start_page": 122,
+   "end_page": 124,
+   "type": "supplement"
+  },
+  {
+   "start_page": 125,
+   "end_page": 126,
+   "type": "Schedule K-1 (Form 1065)"
+  },
+  {
+   "start_page": 127,
+   "end_page": 130,
+   "type": "supplement"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "file_name": "trump_business_2016_DJT Holdings Managing Member LLC 2016.pdf",
+ "pages": 48,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 8,
+   "type": "Form 1120-S"
+  },
+  {
+   "start_page": 9,
+   "end_page": 9,
+   "type": "supplement"
+  },
+  {
+   "start_page": 10,
+   "end_page": 12,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 13,
+   "end_page": 13,
+   "type": "supplement"
+  },
+  {
+   "start_page": 14,
+   "end_page": 17,
+   "type": "Form 4136"
+  },
+  {
+   "start_page": 18,
+   "end_page": 18,
+   "type": "supplement"
+  },
+  {
+   "start_page": 19,
+   "end_page": 19,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 20,
+   "end_page": 20,
+   "type": "supplement"
+  },
+  {
+   "start_page": 21,
+   "end_page": 21,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 22,
+   "end_page": 42,
+   "type": "supplement"
+  },
+  {
+   "start_page": 43,
+   "end_page": 44,
+   "type": "Schedule K-1 (Form 1120-S)"
+  },
+  {
+   "start_page": 45,
+   "end_page": 46,
+   "type": "supplement"
+  },
+  {
+   "start_page": 47,
+   "end_page": 48,
+   "type": "supplement"
+  }
+ ]
+}

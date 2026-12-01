@@ -1,0 +1,101 @@
+{
+ "file_name": "harris_2023_federal_state_returns.pdf",
+ "pages": 40,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 2,
+   "type": "Form 1040"
+  },
+  {
+   "start_page": 3,
+   "end_page": 4,
+   "type": "Schedule 1 (Form 1040)"
+  },
+  {
+   "start_page": 5,
+   "end_page": 6,
+   "type": "Schedule 2 (Form 1040)"
+  },
+  {
+   "start_page": 7,
+   "end_page": 7,
+   "type": "Schedule A (Form 1040)"
+  },
+  {
+   "start_page": 8,
+   "end_page": 8,
+   "type": "Schedule B (Form 1040)"
+  },
+  {
+   "start_page": 9,
+   "end_page": 9,
+   "type": "Schedule C (Form 1040)"
+  },
+  {
+   "start_page": 10,
+   "end_page": 10,
+   "type": "Schedule SE (Form 1040)"
+  },
+  {
+   "start_page": 11,
+   "end_page": 12,
+   "type": "Schedule H (Form 1040)"
+  },
+  {
+   "start_page": 13,
+   "end_page": 13,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 14,
+   "end_page": 14,
+   "type": "Form 8960"
+  },
+  {
+   "start_page": 15,
+   "end_page": 20,
+   "type": "supplement"
+  },
+  {
+   "start_page": 21,
+   "end_page": 26,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 27,
+   "end_page": 27,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 28,
+   "end_page": 28,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 29,
+   "end_page": 29,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 30,
+   "end_page": 35,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 36,
+   "end_page": 36,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 37,
+   "end_page": 39,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 40,
+   "end_page": 40,
+   "type": "supplement"
+  }
+ ]
+}

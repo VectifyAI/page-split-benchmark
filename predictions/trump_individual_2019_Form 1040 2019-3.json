@@ -1,0 +1,56 @@
+{
+ "file_name": "trump_individual_2019_Form 1040 2019-3.pdf",
+ "pages": 70,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 3,
+   "type": "Form 4562"
+  },
+  {
+   "start_page": 4,
+   "end_page": 4,
+   "type": "supplement"
+  },
+  {
+   "start_page": 5,
+   "end_page": 9,
+   "type": "supplement"
+  },
+  {
+   "start_page": 10,
+   "end_page": 10,
+   "type": "supplement"
+  },
+  {
+   "start_page": 11,
+   "end_page": 13,
+   "type": "Form 8938"
+  },
+  {
+   "start_page": 14,
+   "end_page": 14,
+   "type": "supplement"
+  },
+  {
+   "start_page": 15,
+   "end_page": 15,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 16,
+   "end_page": 16,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 17,
+   "end_page": 66,
+   "type": "supplement"
+  },
+  {
+   "start_page": 67,
+   "end_page": 70,
+   "type": "supplement"
+  }
+ ]
+}

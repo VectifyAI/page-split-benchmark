@@ -1,0 +1,116 @@
+{
+ "file_name": "trump_individual_2015_amt_Form 1040 2015-3.pdf",
+ "pages": 204,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 2,
+   "type": "Form 6251"
+  },
+  {
+   "start_page": 3,
+   "end_page": 4,
+   "type": "Schedule H (Form 1040)"
+  },
+  {
+   "start_page": 5,
+   "end_page": 5,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 6,
+   "end_page": 14,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 15,
+   "end_page": 23,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 24,
+   "end_page": 24,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 25,
+   "end_page": 27,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 28,
+   "end_page": 31,
+   "type": "Form 5471"
+  },
+  {
+   "start_page": 32,
+   "end_page": 32,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 33,
+   "end_page": 33,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 34,
+   "end_page": 34,
+   "type": "Form 5471"
+  },
+  {
+   "start_page": 35,
+   "end_page": 36,
+   "type": "Form 4562"
+  },
+  {
+   "start_page": 37,
+   "end_page": 38,
+   "type": "Form 8886"
+  },
+  {
+   "start_page": 39,
+   "end_page": 41,
+   "type": "Form 8858"
+  },
+  {
+   "start_page": 42,
+   "end_page": 42,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 43,
+   "end_page": 190,
+   "type": "supplement"
+  },
+  {
+   "start_page": 191,
+   "end_page": 191,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 192,
+   "end_page": 197,
+   "type": "Form 8865"
+  },
+  {
+   "start_page": 198,
+   "end_page": 198,
+   "type": "supplement"
+  },
+  {
+   "start_page": 199,
+   "end_page": 199,
+   "type": "supplement"
+  },
+  {
+   "start_page": 200,
+   "end_page": 203,
+   "type": "supplement"
+  },
+  {
+   "start_page": 204,
+   "end_page": 204,
+   "type": "Schedule K-1 (Form 1065)"
+  }
+ ]
+}

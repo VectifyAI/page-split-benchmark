@@ -1,0 +1,156 @@
+{
+ "file_name": "trump_individual_2020_Form 1040 2020-2.pdf",
+ "pages": 104,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 7,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 8,
+   "end_page": 11,
+   "type": "Form 4136"
+  },
+  {
+   "start_page": 12,
+   "end_page": 12,
+   "type": "supplement"
+  },
+  {
+   "start_page": 13,
+   "end_page": 14,
+   "type": "Form 4562"
+  },
+  {
+   "start_page": 15,
+   "end_page": 15,
+   "type": "supplement"
+  },
+  {
+   "start_page": 16,
+   "end_page": 17,
+   "type": "Form 4562"
+  },
+  {
+   "start_page": 18,
+   "end_page": 18,
+   "type": "supplement"
+  },
+  {
+   "start_page": 19,
+   "end_page": 20,
+   "type": "Form 4797"
+  },
+  {
+   "start_page": 21,
+   "end_page": 22,
+   "type": "Form 4797"
+  },
+  {
+   "start_page": 23,
+   "end_page": 23,
+   "type": "supplement"
+  },
+  {
+   "start_page": 24,
+   "end_page": 29,
+   "type": "Form 5471"
+  },
+  {
+   "start_page": 30,
+   "end_page": 30,
+   "type": "supplement"
+  },
+  {
+   "start_page": 31,
+   "end_page": 32,
+   "type": "Form 6251"
+  },
+  {
+   "start_page": 33,
+   "end_page": 34,
+   "type": "supplement"
+  },
+  {
+   "start_page": 35,
+   "end_page": 38,
+   "type": "Form 8582"
+  },
+  {
+   "start_page": 39,
+   "end_page": 48,
+   "type": "supplement"
+  },
+  {
+   "start_page": 49,
+   "end_page": 50,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 51,
+   "end_page": 51,
+   "type": "supplement"
+  },
+  {
+   "start_page": 52,
+   "end_page": 58,
+   "type": "Form 8865"
+  },
+  {
+   "start_page": 59,
+   "end_page": 59,
+   "type": "supplement"
+  },
+  {
+   "start_page": 60,
+   "end_page": 61,
+   "type": "Form 8938"
+  },
+  {
+   "start_page": 62,
+   "end_page": 62,
+   "type": "supplement"
+  },
+  {
+   "start_page": 63,
+   "end_page": 63,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 64,
+   "end_page": 64,
+   "type": "supplement"
+  },
+  {
+   "start_page": 65,
+   "end_page": 67,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 68,
+   "end_page": 68,
+   "type": "supplement"
+  },
+  {
+   "start_page": 69,
+   "end_page": 78,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 79,
+   "end_page": 80,
+   "type": "supplement"
+  },
+  {
+   "start_page": 81,
+   "end_page": 90,
+   "type": "supplement"
+  },
+  {
+   "start_page": 91,
+   "end_page": 104,
+   "type": "supplement"
+  }
+ ]
+}

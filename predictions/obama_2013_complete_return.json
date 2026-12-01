@@ -1,0 +1,106 @@
+{
+ "file_name": "obama_2013_complete_return.pdf",
+ "pages": 42,
+ "documents": [
+  {
+   "start_page": 1,
+   "end_page": 2,
+   "type": "Form 1040"
+  },
+  {
+   "start_page": 3,
+   "end_page": 3,
+   "type": "Form 2210"
+  },
+  {
+   "start_page": 4,
+   "end_page": 4,
+   "type": "Schedule A (Form 1040)"
+  },
+  {
+   "start_page": 5,
+   "end_page": 5,
+   "type": "Schedule B (Form 1040)"
+  },
+  {
+   "start_page": 6,
+   "end_page": 6,
+   "type": "Schedule C (Form 1040)"
+  },
+  {
+   "start_page": 7,
+   "end_page": 8,
+   "type": "Schedule D (Form 1040)"
+  },
+  {
+   "start_page": 9,
+   "end_page": 10,
+   "type": "Form 8949"
+  },
+  {
+   "start_page": 11,
+   "end_page": 11,
+   "type": "Schedule SE (Form 1040)"
+  },
+  {
+   "start_page": 12,
+   "end_page": 13,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 14,
+   "end_page": 15,
+   "type": "Form 6251"
+  },
+  {
+   "start_page": 16,
+   "end_page": 17,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 18,
+   "end_page": 21,
+   "type": "supplement"
+  },
+  {
+   "start_page": 22,
+   "end_page": 22,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 23,
+   "end_page": 23,
+   "type": "Form 8960"
+  },
+  {
+   "start_page": 24,
+   "end_page": 32,
+   "type": "supplement"
+  },
+  {
+   "start_page": 33,
+   "end_page": 34,
+   "type": "Form IL-1040"
+  },
+  {
+   "start_page": 35,
+   "end_page": 36,
+   "type": "misc_form"
+  },
+  {
+   "start_page": 37,
+   "end_page": 40,
+   "type": "Form IL-2210"
+  },
+  {
+   "start_page": 41,
+   "end_page": 41,
+   "type": "supplement"
+  },
+  {
+   "start_page": 42,
+   "end_page": 42,
+   "type": "Schedule B (Form 1040)"
+  }
+ ]
+}
